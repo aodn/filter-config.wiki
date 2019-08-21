@@ -6,7 +6,7 @@ A real collection would be: ga-geoserver/marine:seabed_sediments_collection
 
 The geoserver layer is as per the WMS online resource field in the metadata record
 
-The <example_geoserver> directory must correspond with the appropriate configuration in the AODN Portal. That is, the ``filtersDir`` below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
+The <example_geoserver> directory must correspond with the appropriate configuration in the AODN Portal. That is, the ``filtersDir`` in the snippet below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
 
 ```
 
@@ -18,16 +18,28 @@ The <example_geoserver> directory must correspond with the appropriate configura
         wpsUrl: 'http://example.wms.server/geoserver/wps'
     ],
    ```
+A member of the development team will have to add the Portal config if it doesn't already exist.
 
 The following steps can be done through the github website 
 
-1. Create a directory called <example_geoserver> if it doesn't already exist
+1. Create a directory called <example_geoserver> if it doesn't already exist, remembering that it must match with the Portal config as above.
 1. Create a directory under <example_geoserver> called <example_workspace>
 1. Create a file under <example_geoserver>/<example_workspace> called <example_layer>.xml
 1. Under _Commit new file_, tick _Create new branch_ and enter a branch name
 1. Enter a description for your filter config changes and click _Propose new file_ 
 
 The xml file contains the filters that you want to display for the collection. You can copy the example contents below and modify them.
+
+The six types of filters that can be displayed on the portal are:
+
+Type | Description
+--- | ---
+string | Dropdown box with selectable string values. Can be typed into to search values
+datetime | single Date and Time selector
+datetime with wms start and wms end | Portal specific temporal selector with start and end values
+geometrypropertytype | Portal bounding box spatial selector
+boolean | true/false selection box
+double, float, integer, int, long, short, decimal | editable numeric selector, with greater and less than options 
 
 ```
 <?xml version="1.0"?>
@@ -54,7 +66,7 @@ The xml file contains the filters that you want to display for the collection. Y
         <excludedFromDownload>false</excludedFromDownload>
         <wmsStartDateName>time_coverage_start</wmsStartDateName>
         <wmsEndDateName>time_coverage_end</wmsEndDateName>
-    </filter>
+    </filter>geometrypropertytype
     <filter>
         <name>geometry_filter_name</name>
         <type>geometrypropertytype</type>
