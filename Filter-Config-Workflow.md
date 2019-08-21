@@ -29,9 +29,18 @@ The xml file contains the filters that you want to display for the collection. Y
     <filter>
         <name>date_filter_name</name>
         <type>datetime</type>
-        <label>Time Filter Label</label>
+        <label>Date/Time Filter Label</label>
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
+    </filter>
+    <filter>
+        <name>temporal_filter_name</name>
+        <type>datetime</type>
+        <label>Date (UTC)</label>
+        <visualised>true</visualised>
+        <excludedFromDownload>false</excludedFromDownload>
+        <wmsStartDateName>time_coverage_start</wmsStartDateName>
+        <wmsEndDateName>time_coverage_end</wmsEndDateName>
     </filter>
     <filter>
         <name>geometry_filter_name</name>
