@@ -68,3 +68,26 @@ excludeFromDownload | not yet implemented
 
 **To get the WMS property names, go to
 ``https://<mygeoserverurl>/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
+
+```
+<?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:aims="http://aims.gov.au" xmlns:gml="http://www.opengis.net/gml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://aims.gov.au">
+  <xsd:import namespace="http://www.opengis.net/gml" schemaLocation="https://geoserver.data.aims.gov.au:443/schemas/gml/2.1.2/feature.xsd"/>
+  <xsd:complexType name="temperature_deploymentType">
+    <xsd:complexContent>
+      <xsd:extension base="gml:AbstractFeatureType">
+        <xsd:sequence>
+          <xsd:element maxOccurs="1" minOccurs="0" name="time_coverage_start" nillable="true" type="xsd:date"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="time_coverage_end" nillable="true" type="xsd:date"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="depth" nillable="true" type="xsd:double"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="geom" nillable="true" type="gml:GeometryPropertyType"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="site_name" nillable="true" type="xsd:string"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="site_id" nillable="true" type="xsd:int"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="metadata_uuid" nillable="true" type="xsd:string"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="sites_with_climatology_available" nillable="true" type="xsd:boolean"/>
+        </xsd:sequence>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:element name="temperature_deployment" substitutionGroup="gml:_Feature" type="aims:temperature_deploymentType"/>
+</xsd:schema>
+```
