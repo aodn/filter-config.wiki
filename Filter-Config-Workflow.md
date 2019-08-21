@@ -4,11 +4,13 @@ An example data collection in geoserver for this guide: <example-geoserver>/<exa
 A real collection would be: ga-geoserver/marine:seabed_sediments_collection
 The geoserver layer is as per the WMS online resource field in the metadata record
 
-1. Clone the filter-config repo: ``git clone https://github.com/aodn/filter-config.git``
+The following steps can be done through the github website 
+
 1. Create a directory called <example-geoserver> if it doesn't already exist
 1. Create a directory under <example-geoserver> called <example_workspace>
 1. Create a file under <example-geoserver>/<example_workspace> called <example_layer>.xml
-1. Create a new git branch: ``git checkout -b  
+1. Under _Commit new file_, tick _Create new branch_ and enter a branch name
+1. Enter a description for your filter config changes and click _Propose new file_ 
 
 The xml file contains the filters that you want to display for the collection. You can copy the example contents below and modify them.
 
