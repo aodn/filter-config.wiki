@@ -28,8 +28,6 @@ The following steps can be done through the github website
 1. Under _Commit new file_, tick _Create new branch_ and enter a branch name
 1. Enter a description for your filter config changes and click _Propose new file_ 
 
-The xml file contains the filters that you want to display for the collection. You can copy the example contents below and modify them.
-
 The six types of filters that can be displayed on the portal are:
 
 Type | Description
@@ -39,7 +37,10 @@ datetime | single Date and Time selector
 datetime with wms start and wms end | Portal specific temporal selector with start and end values
 geometrypropertytype | Portal bounding box spatial selector
 boolean | true/false selection box
-double, float, integer, int, long, short, decimal | editable numeric selector, with greater and less than options 
+double, float, integer, int, long, short, decimal | editable numeric selector, with greater, less than and between options 
+
+
+The xml file contains the filters that you want to display for the collection. You can copy the example contents below and modify them.
 
 ```
 <?xml version="1.0"?>
@@ -101,7 +102,7 @@ visualised | whether filter applies to the map layer (true - the default) or a l
 excludeFromDownload | not yet implemented
 
 **To get the WMS property names, go to
-``https://<mygeoserverurl>/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
+``https://geoserver-example.endpoint.com/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:aims="http://aims.gov.au" xmlns:gml="http://www.opengis.net/gml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://aims.gov.au">
