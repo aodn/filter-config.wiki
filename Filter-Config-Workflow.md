@@ -50,3 +50,12 @@ The xml file contains the filters that you want to display for the collection. Y
     </filter>
 </filters>
 ``` 
+Each filter can have the following element:
+
+Element | Description
+--- | ---
+name | wms property name for the filter
+type | type of filter (string, datetime, geometrypropertytype, boolean or double) 
+label | label to be displayed for filter on the Portal
+visualised | whether filter applies to the map layer (true - the default) or a linked download layer only (false)
+excludeFromDownload | not yet implemented
