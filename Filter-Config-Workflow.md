@@ -14,37 +14,37 @@ The xml file contains the filters that you want to display for the collection. Y
 <?xml version="1.0"?>
 <filters>
     <filter>
-        <name>data_centre_name</name>
+        <name>string_filter_name</name>
         <type>string</type>
-        <label>Data centre name</label>
+        <label>String Filter Label</label>
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
     </filter>
     <filter>
-        <name>platform_number</name>
-        <type>string</type>
-        <label>Platform Number</label>
-        <visualised>true</visualised>
-        <excludedFromDownload>false</excludedFromDownload>
-    </filter>
-    <filter>
-        <name>juld</name>
+        <name>date_filter_name</name>
         <type>datetime</type>
-        <label>Time</label>
+        <label>Time Filter Label</label>
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
     </filter>
     <filter>
-        <name>position</name>
+        <name>geometry_filter_name</name>
         <type>geometrypropertytype</type>
-        <label>Bounding Box</label>
+        <label>Bounding Box Filter Label</label>
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
     </filter>
     <filter>
-        <name>profile_processing_type</name>
-        <type>string</type>
-        <label>Realtime/Delayed</label>
+        <name>boolean_filter_name</name>
+        <type>boolean</type>
+        <label>Boolean Filter Name</label>
+        <visualised>true</visualised>
+        <excludedFromDownload>false</excludedFromDownload>
+    </filter>
+    <filter>
+        <name>number_filter_name</name>
+        <type>double</type>
+        <label>Number Filter Name</label>
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
     </filter>
