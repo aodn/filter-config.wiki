@@ -60,4 +60,5 @@ label | label to be displayed for filter on the Portal
 visualised | whether filter applies to the map layer (true - the default) or a linked download layer only (false)
 excludeFromDownload | not yet implemented
 
-**To get the WMS property names, run https://mygeoserver.com.au/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer> in a browser. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
+**To get the WMS property names, go to
+``https://<mygeoserverurl>/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
