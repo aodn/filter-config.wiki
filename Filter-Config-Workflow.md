@@ -1,7 +1,9 @@
 # How to create filters for a data collection
 
 An example data collection in geoserver for this guide: <example-geoserver>/<example_workspace>:<example_layer>
+
 A real collection would be: ga-geoserver/marine:seabed_sediments_collection
+
 The geoserver layer is as per the WMS online resource field in the metadata record
 
 The following steps can be done through the github website 
