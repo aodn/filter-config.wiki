@@ -67,7 +67,7 @@ The xml file contains the filters that you want to display for the collection. Y
         <excludedFromDownload>false</excludedFromDownload>
         <wmsStartDateName>time_coverage_start</wmsStartDateName>
         <wmsEndDateName>time_coverage_end</wmsEndDateName>
-    </filter>geometrypropertytype
+    </filter>
     <filter>
         <name>geometry_filter_name</name>
         <type>geometrypropertytype</type>
