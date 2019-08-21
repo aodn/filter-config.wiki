@@ -95,7 +95,7 @@ Each filter can have the following elements:
 
 Element | Description
 --- | ---
-name | WMS property name for the filter**
+name | WMS property name for the filter, this must match with the output from geoserver**
 type | type of filter (string, datetime, geometrypropertytype, boolean or double) 
 label | label to be displayed for filter on the Portal
 visualised | whether filter applies to the map layer (true - the default) or a linked download layer only (false)
