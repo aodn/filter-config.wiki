@@ -6,6 +6,19 @@ A real collection would be: ga-geoserver/marine:seabed_sediments_collection
 
 The geoserver layer is as per the WMS online resource field in the metadata record
 
+The <example_geoserver> directory must correspond with the appropriate configuration in the AODN Portal. That is, the ``filtersDir`` below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
+
+```
+
+    [
+        uri: 'http://example.wms.server/geoserver/wms',
+        wmsVersion: '1.1.1',
+        type: 'GeoserverFilterConfig',
+        filtersDir: "example_geoserver", 
+        wpsUrl: 'http://example.wms.server/geoserver/wps'
+    ],
+   ```
+
 The following steps can be done through the github website 
 
 1. Create a directory called <example_geoserver> if it doesn't already exist
