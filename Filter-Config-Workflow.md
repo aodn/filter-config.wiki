@@ -50,12 +50,14 @@ The xml file contains the filters that you want to display for the collection. Y
     </filter>
 </filters>
 ``` 
-Each filter can have the following element:
+Each filter can have the following elements:
 
 Element | Description
 --- | ---
-name | wms property name for the filter
+name | WMS property name for the filter**
 type | type of filter (string, datetime, geometrypropertytype, boolean or double) 
 label | label to be displayed for filter on the Portal
 visualised | whether filter applies to the map layer (true - the default) or a linked download layer only (false)
 excludeFromDownload | not yet implemented
+
+**To get the WMS property names, run https://mygeoserver.com.au/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer> in a browser. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
