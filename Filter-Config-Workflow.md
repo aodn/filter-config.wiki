@@ -26,7 +26,9 @@ The following steps can be done through the github website
 1. Create a directory under <example_geoserver> called <example_workspace>
 1. Create a file under <example_geoserver>/<example_workspace> called <example_layer>.xml
 1. Under _Commit new file_, tick _Create new branch_ and enter a branch name
-1. Enter a description for your filter config changes and click _Propose new file_ 
+1. Enter a description for your filter config changes and click _Propose new file_
+1. Make your pull request against the _test_ branch. This branch is picked up automatically by Portal RC so the changes will propagate through immediately.
+1. When the changes have been tested in RC, make a pull request to the __prod__ branch in order to propagate the changes to production. 
 
 The six types of filters that can be displayed on the portal are:
 
