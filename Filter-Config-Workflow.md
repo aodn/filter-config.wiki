@@ -6,7 +6,9 @@ A real collection would be: ga-geoserver/marine:seabed_sediments_collection
 
 The geoserver layer is as per the WMS online resource field in the metadata record
 
-The <example_geoserver_directory> directory must correspond with the appropriate configuration in the AODN Portal. The configuration for portal RC is in chef-private, under ``chef-private/data_bags/imos_webapps_portal_known_servers``. The configuration for portal production is in the cloud-deploy github repos, under ``sample-config/ebprep_conf/applications/aodn-portal/application-values.yaml``. That is, the ``filtersDir`` in the snippet below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
+The <example_geoserver_directory> directory must correspond with the appropriate configuration in the AODN Portal. 
+* The configuration for portal RC is in chef-private, under ``chef-private/data_bags/imos_webapps_portal_known_servers``. 
+* The configuration for portal production is in the cloud-deploy github repos, under ``sample-config/ebprep_conf/applications/aodn-portal/application-values.yaml``. That is, the ``filtersDir`` in the snippet below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
 
 ```
 
