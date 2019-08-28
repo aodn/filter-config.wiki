@@ -8,7 +8,9 @@ The geoserver layer is as per the WMS online resource field in the metadata reco
 
 The <example_geoserver_directory> directory must correspond with the appropriate configuration in the AODN Portal. 
 * The configuration for portal RC is in chef-private, under ``chef-private/data_bags/imos_webapps_portal_known_servers``. 
-* The configuration for portal production is in the cloud-deploy github repos, under ``sample-config/ebprep_conf/applications/aodn-portal/application-values.yaml``. That is, the ``filtersDir`` in the snippet below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
+* The configuration for portal production is in the cloud-deploy github repos, under ``sample-config/ebprep_conf/applications/aodn-portal/application-values.yaml``. 
+
+That is, the ``filtersDir`` in the snippet below must match with the <example_geoserver> directory in order for the Portal to know where to look for filters.
 
 ```
 
