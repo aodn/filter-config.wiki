@@ -65,6 +65,7 @@ The xml file contains the filters that you want to display for the collection. Y
         <visualised>true</visualised>
         <excludedFromDownload>false</excludedFromDownload>
     </filter>
+<!-- In the example below, temporal_filter_name must match with a field in the WFS data layer -->
     <filter>
         <name>temporal_filter_name</name>
         <type>datetime</type>
@@ -107,8 +108,8 @@ label | label to be displayed for filter on the Portal
 visualised | whether filter applies to the map layer (true - the default) or a linked download layer only (false)
 excludeFromDownload | not yet implemented
 
-**To get the WMS property names, go to
-``https://geoserver-example.endpoint.com/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file
+**To get the layer property names, go to
+``https://geoserver-example.endpoint.com/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file. The example layer can be either a WMS or WFS layer. Query the WMS layer to find the WMS property names for the filter. Query the WFS layer to find the property name for the portal specific temporal filter (commented in the XML example above).
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:aims="http://aims.gov.au" xmlns:gml="http://www.opengis.net/gml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://aims.gov.au">
