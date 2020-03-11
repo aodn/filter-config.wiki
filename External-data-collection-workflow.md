@@ -17,7 +17,7 @@
    ```
    A member of the development team will have to add the Portal config if it doesn't already exist.
 
-2. If not already available, run up test stack in the `external` account.
+2. If not already available, the dev team will need to run up test stack in the `external` account.
 
    For example:
    ``AWS_PROFILE=external-admin bin/stackman deploy -n csiro-external -p ../cloud-deploy-config/vars/aodnstack/aodnstack_csiro.yaml``
