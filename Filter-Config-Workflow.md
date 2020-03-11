@@ -34,11 +34,12 @@ The following steps can be done through the github website
 1. Make your pull request against the _test_ branch. This branch is picked up automatically by Portal RC so the changes will propagate through immediately.
 1. When the changes have been tested in RC, make a pull request to the __prod__ branch in order to propagate the changes to production. 
 
-The six types of filters that can be displayed on the portal are:
+The seven types of filters that can be displayed on the portal are:
 
 Type | Description
 --- | ---
-string | Dropdown box with selectable string values. Can be typed into to search values
+singlestring | Dropdown box with one selectable string value. Can be typed in to search values
+string | Dropdown box with selectable string values. Multiple strings can be selected. Can be typed into to search values
 datetime | single Date and Time selector
 datetime with wms start and wms end | Portal specific temporal selector with start and end values
 geometrypropertytype | Portal bounding box spatial selector
