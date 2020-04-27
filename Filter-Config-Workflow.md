@@ -110,7 +110,7 @@ visualised | whether filter applies to the map layer (true - the default) or a l
 excludeFromDownload | not yet implemented
 
 **To get the layer property names, go to
-``https://geoserver-example.endpoint.com/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file. The example layer can be either a WMS or WFS layer. Query the WMS layer to find the WMS property names for the filter. Query the WFS layer to find the property name for the portal specific temporal filter (commented in the XML example above).
+``https://geoserver-example.endpoint.com/geoserver/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file. The example layer can be either a WMS or WFS layer. Query the WMS layer to find the WMS property names for the filter. Query the WFS layer to find the property name for the portal specific temporal filter (commented in the XML example above).
 
 ```
 <?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:aims="http://aims.gov.au" xmlns:gml="http://www.opengis.net/gml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://aims.gov.au">
