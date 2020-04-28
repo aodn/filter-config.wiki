@@ -112,25 +112,29 @@ excludeFromDownload | not yet implemented
 **To get the layer property names, go to
 ``https://geoserver-example.endpoint.com/geoserver/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=<example_workspace>:<example_layer>``. Note the _name_ fields in the output which correspond to the _name_ elements in the xml file. The example layer can be either a WMS or WFS layer. Query the WMS layer to find the WMS property names for the filter. Query the WFS layer to find the property name for the portal specific temporal filter (commented in the XML example above).
 
+An example query URL is ``https://www.cmar.csiro.au/geoserver/wms?request=DescribeFeatureType&service=WFS&version=1.0.0&typeName=aodn:Sediment_sampling`` and the associated XML output is below
+
 ```
-<?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:aims="http://aims.gov.au" xmlns:gml="http://www.opengis.net/gml" xmlns:xsd="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://aims.gov.au">
-  <xsd:import namespace="http://www.opengis.net/gml" schemaLocation="https://geoserver.data.aims.gov.au:443/schemas/gml/2.1.2/feature.xsd"/>
-  <xsd:complexType name="temperature_deploymentType">
+<?xml version="1.0" encoding="UTF-8"?><xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:aodn="aodn.org.au" xmlns:gml="http://www.opengis.net/gml" elementFormDefault="qualified" targetNamespace="aodn.org.au">
+  <xsd:import namespace="http://www.opengis.net/gml" schemaLocation="https://www.cmar.csiro.au/geoserver/schemas/gml/2.1.2/feature.xsd"/>
+  <xsd:complexType name="Sediment_samplingType">
     <xsd:complexContent>
       <xsd:extension base="gml:AbstractFeatureType">
         <xsd:sequence>
-          <xsd:element maxOccurs="1" minOccurs="0" name="time_coverage_start" nillable="true" type="xsd:date"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="time_coverage_end" nillable="true" type="xsd:date"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="depth" nillable="true" type="xsd:double"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="geom" nillable="true" type="gml:GeometryPropertyType"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="site_name" nillable="true" type="xsd:string"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="site_id" nillable="true" type="xsd:int"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="metadata_uuid" nillable="true" type="xsd:string"/>
-          <xsd:element maxOccurs="1" minOccurs="0" name="sites_with_climatology_available" nillable="true" type="xsd:boolean"/>
+          <xsd:element maxOccurs="1" minOccurs="1" name="SURVEY_NAME" nillable="false" type="xsd:string"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="STATION_CODE" nillable="true" type="xsd:string"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="TIME_COVERAGE_START" nillable="true" type="xsd:dateTime"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="TIME_COVERAGE_END" nillable="true" type="xsd:dateTime"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="BOTTOM_DEPTH" nillable="true" type="xsd:decimal"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="GEOLOC" nillable="true" type="gml:PointPropertyType"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="LATITUDE" nillable="true" type="xsd:decimal"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="LONGITUDE" nillable="true" type="xsd:decimal"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="SOURCE" nillable="true" type="xsd:string"/>
+          <xsd:element maxOccurs="1" minOccurs="0" name="DEVICE_USED" nillable="true" type="xsd:string"/>
         </xsd:sequence>
       </xsd:extension>
     </xsd:complexContent>
   </xsd:complexType>
-  <xsd:element name="temperature_deployment" substitutionGroup="gml:_Feature" type="aims:temperature_deploymentType"/>
+  <xsd:element name="Sediment_sampling" substitutionGroup="gml:_Feature" type="aodn:Sediment_samplingType"/>
 </xsd:schema>
 ```
